@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "666071357456",
+    "project_id": "ruangwarga",
+    "storage_bucket": "ruangwarga.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666071357456:android:c75336ba8e68990ce51295",
+        "android_client_info": {
+          "package_name": "com.example.ruangwarga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "666071357456-ppq7eflv0smet3hskrs4rrrh7st795di.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8_Wr62ivkKJHi2hIMh6xtivYtogo6l54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "666071357456-ppq7eflv0smet3hskrs4rrrh7st795di.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "666071357456-gdole7m01p32m7itafi3ollkq5r1ba8e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ruangwarga"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666071357456:android:d3bdb4d4f21f2fbee51295",
+        "android_client_info": {
+          "package_name": "com.ruangwarga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "666071357456-ppq7eflv0smet3hskrs4rrrh7st795di.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8_Wr62ivkKJHi2hIMh6xtivYtogo6l54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "666071357456-ppq7eflv0smet3hskrs4rrrh7st795di.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "666071357456-gdole7m01p32m7itafi3ollkq5r1ba8e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ruangwarga"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
